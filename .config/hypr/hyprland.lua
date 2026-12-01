@@ -223,7 +223,7 @@ hl.bind(
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(menu))
-hl.bind(mainMod .. "+ SHIFT + O", hl.dsp.exec_cmd(dmenu))
+hl.bind(mainMod .. " + SHIFT + O", hl.dsp.exec_cmd(dmenu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 
 hl.bind(mainMod .. " + SHIFT + T", function()
